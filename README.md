@@ -1,4 +1,10 @@
-# 🎓 LearnWise AI – Your Personalized AI Learning Assistant
+## 🌐 Live Demo
+
+🚀 **Try LearnWise AI here:**
+
+[Launch LearnWise AI](https://learnwise-ai-ishika.streamlit.app/)
+
+Experience AI-powered personalized learning, quiz generation, resume analysis, and student progress tracking.# 🎓 LearnWise AI – Your Personalized AI Learning Assistant
 
 LearnWise AI is an AI-powered personalized learning platform designed to help students learn smarter, track their academic progress, and improve their skills through intelligent AI-based tools.
 
