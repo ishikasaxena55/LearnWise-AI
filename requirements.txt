@@ -3,3 +3,4 @@ plotly
 groq
 python-dotenv
 pandas
+streamlit-autorefresh
