@@ -131,6 +131,10 @@ B.Tech – Information Technology
 GitHub: https://github.com/ishikasaxena55
 
 LinkedIn: https://linkedin.com/in/ishika-saxena-353309402
+## 🌐 Live Demo
+
+Experience LearnWise AI:
+https://learnwise-ai-ishika.streamlit.app/
 
 ---
 
