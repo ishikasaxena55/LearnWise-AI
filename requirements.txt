@@ -4,3 +4,4 @@ groq
 python-dotenv
 pandas
 streamlit-autorefresh
+pypdf
